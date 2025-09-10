@@ -1,0 +1,109 @@
+/* Common Styles for Login Page */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+    background-color: #E0F7FA; /* Light green background */
+    color: #2E7D32; /* Dark green text */
+    background-image: url('/img/farm-background.jpg'); /* Add your background image */
+    background-size: cover;
+    background-position: center;
+}
+
+.container {
+    max-width: 400px; /* Max width for the form container */
+    margin: 100px auto; /* Center the container */
+    padding: 20px; /* Padding around the container */
+    background-color: rgba(255, 255, 255, 0.9); /* White background with slight transparency */
+    border-radius: 10px; /* Rounded corners */
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2); /* Subtle shadow */
+}
+
+h2 {
+    text-align: center; /* Center the heading */
+    color: #2E7D32; /* Dark green for heading */
+}
+
+label {
+    display: block; /* Make labels block elements */
+    margin-bottom: 5px; /* Space below labels */
+    color: #2E7D32; /* Dark green text for labels */
+}
+
+input[type="email"],
+input[type="password"] {
+    width: 100%; /* Full-width input fields */
+    padding: 10px; /* Padding inside input fields */
+    margin-bottom: 15px; /* Space below each input field */
+    border: 2px solid #2E7D32; /* Dark green border */
+    border-radius: 5px; /* Rounded corners */
+    font-size: 16px; /* Font size for input fields */
+    transition: border-color 0.3s; /* Smooth border color transition */
+    backdrop-filter: blur(4px); /* Blur effect */
+}
+
+input[type="email"]:focus,
+input[type="password"]:focus {
+    border-color: #45a049; /* Darker shade on focus */
+    outline: none; /* Remove default outline */
+}
+
+button {
+    background-color: #2E7D32; /* Dark green background */
+    color: #FFFFFF; /* White text */
+    padding: 10px 15px; /* Padding for button */
+    border: none; /* No border */
+    border-radius: 5px; /* Rounded corners */
+    cursor: pointer; /* Cursor changes to pointer */
+    font-size: 16px; /* Font size for button */
+    transition: background-color 0.3s, transform 0.3s; /* Smooth transitions */
+    width: 100%; /* Full-width button */
+}
+
+button:hover {
+    background-color: #45a049; /* Darker shade on hover */
+    transform: translateY(-3px); /* Slight lift effect on hover */
+}
+
+.google-button {
+    background-color: #DB4437; /* Google color */
+    margin-top: 10px; /* Space above Google button */
+}
+
+.google-button:hover {
+    background-color: #C13524; /* Darker shade on hover */
+}
+
+/* Responsive Styles */
+@media (max-width: 768px) {
+    .container {
+        margin: 50px auto; /* Reduce margin for smaller screens */
+        padding: 15px; /* Reduce padding */
+    }
+
+    h2 {
+        font-size: 24px; /* Smaller heading size */
+    }
+
+    input[type="email"],
+    input[type="password"] {
+        font-size: 14px; /* Smaller font size */
+        padding: 8px; /* Smaller padding */
+    }
+
+    button {
+        font-size: 14px; /* Smaller button font size */
+        padding: 8px; /* Smaller button padding */
+    }
+}
+
+@media (max-width: 480px) {
+    .container {
+        max-width: 90%; /* Increase width on very small screens */
+        margin: 20px auto; /* Further reduce margin */
+    }
+
+    h2 {
+        font-size: 20px; /* Smaller heading size */
+    }
+}

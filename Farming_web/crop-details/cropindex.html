@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AquaFarm Insight - Crop & Vegetable Suggestion</title>
+    <link rel="stylesheet" href="/crop-details/crops.css"> <!-- Update this path if needed -->
+    
+</head>
+<body>
+    <!-- Header Section -->
+    <header>
+       
+        <nav>
+            <ul>
+                <li><a href="/template/index.html">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="intro">
+        <h2>Crops, Vegetables, and Fruits</h2>
+        <p>Select a crop below to learn more about it.</p>
+    </section>
+
+    <section class="grid">
+        <div class="card" onclick="openDetails('cotton')">
+            <img src="/img/cotton.jpg" alt="Cotton">
+            <h3>Cotton</h3>
+        </div>
+        <div class="card" onclick="openDetails('soybean')">
+            <img src="/img/soyabean.jpg" alt="Soybean">
+            <h3>Soybean</h3>
+        </div>
+        <div class="card" onclick="openDetails('chilli')">
+            <img src="/img/chilli.jpg" alt="Chilli">
+            <h3>Chilli</h3>
+        </div>
+    
+        <div class="card" onclick="openDetails('tomato')">
+            <img src="/img/tomato.jpg" alt="Tomato">
+            <h3>Tomato</h3>
+        </div>
+        <div class="card" onclick="openDetails('paddy')">
+            <img src="/img/paddy.jpg" alt="Paddy">
+            <h3>Paddy</h3>
+        </div>
+        <div class="card" onclick="openDetails('sugarcane')">
+            <img src="/img/sugercane.jpg" alt="Sugarcane">
+            <h3>Sugarcane</h3>
+        </div>
+        <div class="card" onclick="openDetails('ridge_gourd')">
+            <img src="/img/ridge.jpg" alt="Ridge Gourd">
+            <h3>Ridge Gourd</h3>
+        </div>
+        <div class="card" onclick="openDetails('malze')">
+            <img src="/img/maize.jpg" alt="Malze">
+            <h3>Malze</h3>
+        </div>
+        <div class="card" onclick="openDetails('onion')">
+            <img src="/img/onion.jpg" alt="Onion">
+            <h3>Onion</h3>
+        </div>
+        <div class="card" onclick="openDetails('papaya')">
+            <img src="/img/papaya.jpg" alt="Papaya">
+            <h3>Papaya</h3>
+        </div>
+        <div class="card" onclick="openDetails('cauliflower')">
+            <img src="/img/" alt="Cauliflower">
+            <h3>Cauliflower</h3>
+        </div>
+        <div class="card" onclick="openDetails('red_gram')">
+            <img src="/img/red_gram.jpg" alt="Red Gram (Tur)">
+            <h3>Red Gram (Tur)</h3>
+        </div>
+        <div class="card" onclick="openDetails('ginger')">
+            <img src="/img/ginger.jpg" alt="Ginger">
+            <h3>Ginger</h3>
+        </div>
+        <div class="card" onclick="openDetails('turmeric')">
+            <img src="/img/turmeric.jpg" alt="Turmeric">
+            <h3>Turmeric</h3>
+        </div>
+        <div class="card" onclick="openDetails('brinjal')">
+            <img src="/img/brinjal.jpg" alt="Brinjal">
+            <h3>Brinjal</h3>
+        </div>
+        <div class="card" onclick="openDetails('coriander')">
+            <img src="/img/coriander.jpg" alt="Coriander">
+            <h3>Coriander</h3>
+        </div>
+        <div class="card" onclick="openDetails('bitter_gourd')">
+            <img src="/img/bitter_gourd.jpg" alt="Bitter Gourd">
+            <h3>Bitter Gourd</h3>
+        </div>
+        <div class="card" onclick="openDetails('capsicum')">
+            <img src="/img/capsicum.jpg" alt="Capsicum">
+            <h3>Capsicum</h3>
+        </div>
+        <div class="card" onclick="openDetails('cabbage')">
+            <img src="/img/cabbage.jpg" alt="Cabbage">
+            <h3>Cabbage</h3>
+        </div>
+        <div class="card" onclick="openDetails('okra')">
+            <img src="/img/okra.jpg" alt="Okra">
+            <h3>Okra</h3>
+        </div>
+        <div class="card" onclick="openDetails('cucumber')">
+            <img src="/img/cucumber.jpg" alt="Cucumber">
+            <h3>Cucumber</h3>
+        </div>
+        <div class="card" onclick="openDetails('grapes')">
+            <img src="/img/grapes.jpg" alt="Grapes">
+            <h3>Grapes</h3>
+        </div>
+        <div class="card" onclick="openDetails('groundnut')">
+            <img src="/img/groundnut.jpg" alt="Groundnut">
+            <h3>Groundnut</h3>
+        </div>
+        <div class="card" onclick="openDetails('garlic')">
+            <img src="/img/garlic.jpg" alt="Garlic">
+            <h3>Garlic</h3>
+        </div>
+        <div class="card" onclick="openDetails('green_gram')">
+            <img src="/img/green_gram.jpg" alt="Green Gram">
+            <h3>Green Gram</h3>
+        </div>
+        <div class="card" onclick="openDetails('potato')">
+            <img src="/img/potato.jpg" alt="Potato">
+            <h3>Potato</h3>
+        </div>
+        <div class="card" onclick="openDetails('pomegranate')">
+            <img src="/img/pomegranate.jpg" alt="Pomegranate">
+            <h3>Pomegranate</h3>
+        </div>
+        <div class="card" onclick="openDetails('mango')">
+            <img src="/img/mango.jpg" alt="Mango">
+            <h3>Mango</h3>
+        </div>
+        <div class="card" onclick="openDetails('drumstick')">
+            <img src="/img/drumstick.jpg" alt="Drumstick">
+            <h3>Drumstick</h3>
+        </div>
+        <div class="card" onclick="openDetails('sweet_corn')">
+            <img src="/img/sweet_corn.jpg" alt="Sweet Corn">
+            <h3>Sweet Corn</h3>
+        </div>
+        <div class="card" onclick="openDetails('guava')">
+            <img src="/img/guava.jpg" alt="Guava">
+            <h3>Guava</h3>
+        </div>
+        <div class="card" onclick="openDetails('fenugreek')">
+            <img src="/img/fenugreek.jpg" alt="Fenugreek">
+            <h3>Fenugreek</h3>
+        </div>
+        <div class="card" onclick="openDetails('banana')">
+            <img src="/img/banana.jpg" alt="Banana">
+            <h3>Banana</h3>
+        </div>
+        <div class="card" onclick="openDetails('red_chilli')">
+            <img src="/img/red_chilli.jpg" alt="Red Chilli">
+            <h3>Red Chilli</h3>
+        </div>
+        <div class="card" onclick="openDetails('orange')">
+            <img src="/img/orange.jpg" alt="Orange">
+            <h3>Orange</h3>
+        </div>
+        <div class="card" onclick="openDetails('pumpkin')">
+            <img src="/img/pumpkin.jpg" alt="Pumpkin">
+            <h3>Pumpkin</h3>
+        </div>
+        <div class="card" onclick="openDetails('custard_apple')">
+            <img src="/img/custard_apple.jpg" alt="Custard Apple">
+            <h3>Custard Apple</h3>
+        </div>
+        <div class="card" onclick="openDetails('dolichos_bean')">
+            <img src="/img/dolichos_bean.jpg" alt="Dolichos Bean">
+            <h3>Dolichos Bean</h3>
+        </div>
+        <div class="card" onclick="openDetails('black_gram')">
+            <img src="/img/black_gram.jpg" alt="Black Gram">
+            <h3>Black Gram</h3>
+        </div>
+        <div class="card" onclick="openDetails('lemon')">
+            <img src="/img/lemon.jpg" alt="Lemon">
+            <h3>Lemon</h3>
+        </div>
+        <div class="card" onclick="openDetails('chickpea')">
+            <img src="/img/chickpea.jpg" alt="Chickpea">
+            <h3>Chickpea</h3>
+        </div>
+        <div class="card" onclick="openDetails('watermelon')">
+            <img src="/img/watermelon.jpg" alt="Watermelon">
+            <h3>Watermelon</h3>
+        </div>
+        <div class="card" onclick="openDetails('wheat')">
+            <img src="/img/wheat.jpg" alt="Wheat">
+            <h3>Wheat</h3>
+        </div>
+    </section>
+    
+
+    <footer>
+        <p>&copy; 2024 AquaFarm Insight | All rights reserved</p>
+    </footer>
+
+    <script src="/js/crop.js"></script>
+</body>
+</html>

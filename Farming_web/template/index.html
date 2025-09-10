@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AquaFarm Insight</title>
+    <link rel="stylesheet" href="/css/styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Header Section -->
+    <header>
+        <div class="logo"><a href="#home">AquaFarm Insight</a></div>
+        <nav>
+            <ul class="navbar">
+                <li><a href="#home" class="active">Home</a></li>
+                <li><a href="#features">Features</a></li>
+                <li><a href="#how-it-works">How It Works</a></li>
+                <li><a href="#about">About </a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li>
+                    <a href="#" id="language-selector" onclick="toggleLanguage()">🌐</a>
+                    <div id="language-dropdown" style="display: none;">
+                        <a href="#" onclick="setLanguage('en')">English</a>
+                        <a href="#" onclick="setLanguage('hi')">हिन्दी</a>
+                        <a href="#" onclick="setLanguage('mr')">मराठी</a>
+                    </div>
+                </li>
+            </ul>
+        </nav>
+        <button class="cta" id="login">Get Started</button>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-text">
+            <h1>Empowering Farmers with Real-Time Crop & Water Management</h1>
+            <p>Detect crop diseases, manage water efficiently, and protect your farm with NASA's satellite data.</p>
+            <button class="cta" id="login2">Start Now</button>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="features">
+        <h2>Features</h2>
+        <div class="feature-detail">
+            <h3>Detect Crop Diseases</h3>
+            <p>Our tool uses real-time satellite data to help you detect potential crop diseases early.</p>
+            <img src="/img/cropdisease .jpg" alt="Crop Disease Detection" />
+        </div>
+        <div class="feature-detail" id="card">
+            <h3>Manage Water Resources</h3>
+            <p>Get insights on soil moisture and rainfall to optimize water usage.</p>
+            <img src="/img/watermanagment.jpg" alt="Water Management" />
+        </div>
+    </section>
+    <div class="card-container">
+        <div class="card">
+            <img src="/img/20241006_103250.jpg" alt="Card Image" class="card-image">
+            <div class="card-content">
+                <h2 class="card-title">Crop Disease Detection</h2>
+                <p class="card-description">Ai crop detection using machine learning.</p>
+                <button class="card-button" id="c1">Click Here</button>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="/img/croprec.jpg" alt="Card Image" class="card-image">
+            <div class="card-content">
+                <h2 class="card-title">Crop Reccomandation System</h2>
+                <p class="card-description">A system helps farmers select to select suitable crops</p>
+                <button class="card-button" id="c2">Click Here</button>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="/img/weather.jpg" alt="Card Image" class="card-image">
+            <div class="card-content">
+                <h2 class="card-title">Realtime weather Updates</h2>
+                <p class="card-description">Provides a realtime weathar updates.</p>
+                <button class="card-button" id="c3">Click Here</button>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://via.placeholder.com/300" alt="Card Image" class="card-image">
+            <div class="card-content">
+                <h2 class="card-title">Card Title 4</h2>
+                <p class="card-description">Description of the card content.</p>
+                <button class="card-button">More Info</button>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://via.placeholder.com/300" alt="Card Image" class="card-image">
+            <div class="card-content">
+                <h2 class="card-title">Card Title 5</h2>
+                <p class="card-description">Description of the card content.</p>
+                <button class="card-button">More Info</button>
+            </div>
+        </div>
+    </div>
+
+
+    <!-- How It Works Section -->
+    <section id="how-it-works" class="how-it-works">
+        <h2>How It Works</h2>
+        <div class="step">
+            <h3>Step 1: Enter Your Location</h3>
+            <p>Farmers enter their farm's location for personalized data.</p>
+            <img src="/img/locationentry.jpg" alt="Location Entry" />
+        </div>
+        <div class="step">
+            <h3>Step 2: NASA’s Data is Analyzed</h3>
+            <p>The system processes satellite data to provide water and crop insights.</p>
+            <img src="/img/dataanlayse.jpg" alt="Data Analysis" />
+        </div>
+        <div class="step">
+            <h3>Step 3: Get Alerts and Advice</h3>
+            <p>Receive real-time alerts and suggestions tailored to your farm's needs.</p>
+            <img src="/img/alert.jpg" alt="Alerts and Advice" />
+        </div>
+    </section>
+
+    <!-- About Us Section -->
+    <section id="about">
+        <h2>About Us</h2>
+        <p>AquaFarm Insight is dedicated to providing farmers with the tools and information they need to succeed. Our mission is to empower farmers with real-time data to make informed decisions.</p>
+        <p>Our website features several functions to assist farmers:</p>
+        <ul>
+            <li><strong>Crop Disease Detection:</strong> Early identification of diseases helps in taking timely action.</li>
+            <li><strong>Crop Recommendations:</strong> Suggests suitable crops based on current climate conditions.</li>
+            <li><strong>Fertilizer Calculator:</strong> Provides optimal fertilizer usage to enhance crop yield.</li>
+            <li><strong>Flood Alerts:</strong> Alerts farmers of potential flooding based on weather data.</li>
+        </ul>
+        <p>Created by Team Cascade, consisting of 6 dedicated members:</p>
+        <div class="team">
+            <div class="member">
+                <img src="member1.jpg" alt="Member 1" />
+                <p>sahil gite</p>
+            </div>
+            <div class="member">
+                <img src="member2.jpg" alt="Member 2" />
+                <p>mayur sagar</p>
+            </div>
+            <div class="member">
+                <img src="member3.jpg" alt="Member 3" />
+                <p>vivek sonawane</p>
+            </div>
+            <div class="member">
+                <img src="member4.jpg" alt="Member 4" />
+                <p>Member 4</p>
+            </div>
+            <div class="member">
+                <img src="member5.jpg" alt="Member 5" />
+                <p>Member 5</p>
+            </div>
+            <div class="member">
+                <img src="member6.jpg" alt="Member 6" />
+                <p>Member 6</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Us Section -->
+    <section id="contact">
+        <div class="contact-form">
+            <h2>Contact Us</h2>
+            <form id="contact-form">
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="name" required>
+        
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required>
+        
+                <label for="phone">Phone:</label>
+                <input type="tel" id="phone" name="phone" required>
+        
+                <label for="description">Description:</label>
+                <textarea id="description" name="description" required></textarea>
+        
+                <button type="submit">Send</button>
+            </form>
+        </div>
+        
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2024 AquaFarm Insight. All rights reserved.</p>
+            <div class="social-links">
+                <a href="#">Facebook</a>
+                <a href="#">Instagram</a>
+                <a href="#">Twitter</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="/js/scripts.js"></script>
+    <script src="/js/translation.js"></script>
+</body>
+</html>

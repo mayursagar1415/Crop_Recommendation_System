@@ -1,0 +1,52 @@
+[
+    {
+        "name": "Wheat",
+        "districts": [
+            {
+                "district": "Pune",
+                "talukas": [
+                    {
+                        "taluka": "Haveli",
+                        "villages": ["Aundh", "Shivajinagar", "Kothrud"]
+                    },
+                    {
+                        "taluka": "Baramati",
+                        "villages": ["Baramati Village", "Someshwar", "Malegaon"]
+                    }
+                ]
+            },
+            {
+                "district": "Nagpur",
+                "talukas": [
+                    {
+                        "taluka": "Nagpur Rural",
+                        "villages": ["Wadi", "Katol", "Kamptee"]
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "name": "Rice",
+        "districts": [
+            {
+                "district": "Thane",
+                "talukas": [
+                    {
+                        "taluka": "Bhiwandi",
+                        "villages": ["Bhiwandi", "Padgha", "Kalyan"]
+                    }
+                ]
+            },
+            {
+                "district": "Raigad",
+                "talukas": [
+                    {
+                        "taluka": "Panvel",
+                        "villages": ["Panvel", "Khandeshwar", "Khalapur"]
+                    }
+                ]
+            }
+        ]
+    }
+]

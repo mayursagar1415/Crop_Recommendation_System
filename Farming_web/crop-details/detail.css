@@ -1,0 +1,147 @@
+/* General Reset */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/* Body styles */
+body {
+    margin: 0;
+    font-family: 'Arial', sans-serif;
+    background-image: linear-gradient(to right, #e8f5e9, #c8e6c9); /* Subtle gradient background */
+    color: #333; /* Dark text */
+    padding: 20px;
+}
+
+/* Main content container */
+.container {
+    max-width: 900px;
+    margin: 0 auto;
+    background-color: #ffffff;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+/* Heading styles */
+h1 {
+    font-size: 2rem;
+    color: #0f5132;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+/* Section headings */
+h2 {
+    font-size: 1.5rem;
+    color: #0a4b23;
+    margin-top: 30px;
+    margin-bottom: 10px;
+    text-align: center; /* Center the section headings */
+}
+
+/* Main crop image */
+#crop-image {
+    display: block;
+    max-width: 300px; /* Smaller and more proportional */
+    height: auto;
+    border-radius: 12px;
+    margin: 20px auto; /* Center the main image */
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+    transition: transform 0.3s ease-in-out; /* Animation for hover */
+}
+
+#crop-image:hover {
+    transform: scale(1.05); /* Slight zoom on hover */
+}
+
+/* Other images (climate, soil, etc.) */
+img {
+    display: block; /* Ensure images are block elements */
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+    margin: 10px auto; /* Center the images */
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* Paragraph styles */
+p {
+    font-size: 1.1rem;
+    line-height: 1.6;
+    margin-top: 10px;
+    margin-bottom: 20px;
+    color: #555;
+    padding: 15px;
+    background-color: #f9f9f9; /* Light background for paragraphs */
+    border: 1px solid #ddd; /* Light border */
+    border-radius: 8px; /* Rounded corners */
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1); /* Subtle shadow */
+    max-width: 800px; /* Set maximum width for paragraphs */
+    margin-left: auto; /* Center the paragraph */
+    margin-right: auto; /* Center the paragraph */
+}
+
+/* Back button styles */
+.back-button {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 10px 20px;
+    text-decoration: none;
+    background-color: #007BFF;
+    color: white;
+    border-radius: 6px;
+    font-size: 1rem;
+    text-align: center;
+    transition: background-color 0.3s ease, transform 0.2s;
+}
+
+.back-button:hover {
+    background-color: #0056b3;
+    transform: translateY(-2px); /* Lift button on hover */
+}
+
+/* Section container styling for better spacing */
+section {
+    margin-bottom: 30px;
+}
+
+/* Responsive styles */
+@media (max-width: 768px) {
+    h1 {
+        font-size: 1.75rem;
+    }
+
+    h2 {
+        font-size: 1.25rem;
+    }
+
+    p {
+        font-size: 1rem;
+        max-width: 100%; /* Allow full width on smaller screens */
+    }
+
+    #crop-image {
+        max-width: 200px; /* Smaller image on smaller screens */
+    }
+}
+
+/* Back button styles */
+.back-button {
+    display: inline-block;
+    margin: 20px 0; /* Add margin for spacing */
+    padding: 10px 20px;
+    text-decoration: none;
+    background-color: #007BFF; /* Blue background */
+    color: white;
+    border-radius: 6px;
+    font-size: 1rem;
+    text-align: center;
+    transition: background-color 0.3s ease, transform 0.2s;
+}
+
+.back-button:hover {
+    background-color: #0056b3; /* Darker blue on hover */
+    transform: translateY(-2px); /* Lift button on hover */
+}
